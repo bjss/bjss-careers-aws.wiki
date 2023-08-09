@@ -1,5 +1,3 @@
-# Candidate Support
-
 ## FAQs
 
 ### How many tasks do I need to complete?
